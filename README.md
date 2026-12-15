@@ -17,3 +17,6 @@ On Linux, Chromium also needs system libraries such as NSS, NSPR, and ALSA; cons
 Results are appended incrementally to `clark_cases.jsonl`, one JSON object per case. Case information is structured; parties, dispositions, and events are text grouped by section. Collapsed or unloaded content may be omitted. Re-running with the same output file skips saved case IDs; choose another file with `--output FILE`. Treat case data as potentially sensitive.
 
 The court may limit a search to 200 cases. If the results warn that more cases may exist, perform narrower searches (for example by filing date) and re-run using the same output file. Results depend on the portal's coverage and currently displayed sections.
+
+employment discrimination cases in particular
+https://violationtracker.goodjobsfirst.org/
